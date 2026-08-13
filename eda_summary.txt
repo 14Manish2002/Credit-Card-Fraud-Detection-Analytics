@@ -1,0 +1,25 @@
+CREDIT CARD FRAUD DETECTION — EDA SUMMARY
+==================================================
+Rows: 100,000   Columns: 31
+Missing values: 0
+Duplicate rows: 0
+Genuine transactions: 99,830
+Fraudulent transactions: 170
+Fraud rate: 0.1700%
+Imbalance ratio (genuine:fraud): 587.2 : 1
+
+Amount statistics — Genuine vs Fraud
+         count        mean         std   min   25%     50%       75%      max
+Class                                                                        
+0      99830.0   37.036952   57.681377  0.50  9.58  20.270   42.6100  2269.90
+1        170.0  163.401824  308.017804  0.63  3.38  21.045  229.7725  3013.35
+
+Time statistics (seconds since first transaction)
+count    100000.000000
+mean      93330.365830
+std       46766.801074
+min          73.000000
+25%       50987.750000
+50%       86942.000000
+75%      137490.250000
+max      172799.000000
